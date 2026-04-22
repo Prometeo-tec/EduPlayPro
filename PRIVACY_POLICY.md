@@ -41,5 +41,21 @@ Implementamos medidas de seguridad técnicas para proteger tus datos, incluyendo
 ## 7. Cambios en esta Política
 Podemos actualizar nuestra Política de Privacidad ocasionalmente. Se te notificará cualquier cambio mediante la actualización de la fecha en la parte superior de este documento.
 
-## 8. Contacto
-Si tienes preguntas sobre esta política de privacidad, puedes contactarnos en: **[PrometeoTec@outlook.com]**
+## 8. Eliminación de Cuenta y Datos
+
+En cumplimiento con las políticas de Google Play, proporcionamos un método sencillo para que los usuarios soliciten la eliminación de su cuenta y los datos asociados:
+
+### Pasos para solicitar la eliminación:
+1. Envía un correo electrónico a **PrometeoTec@outlook.com** con el asunto "Solicitud de Eliminación de Datos - EduPlay".
+2. Incluye en el correo la dirección de Gmail con la que te registraste en la aplicación.
+
+### Datos que se eliminarán:
+Al procesar tu solicitud, eliminaremos de forma permanente de nuestros servidores:
+- Tu perfil de usuario (Nombre, Correo, Foto).
+- Todas las sesiones de juego y mapas mentales respaldados en la nube.
+
+### Datos que se conservan:
+- No conservamos datos después de la eliminación. La eliminación es inmediata y total una vez procesada la solicitud (máximo 7 días hábiles).
+
+## 9. Contacto
+Si tienes preguntas sobre esta política de privacidad o sobre la eliminación de tus datos, puedes contactarnos en: **PrometeoTec@outlook.com**
