@@ -1,6 +1,6 @@
 # Política de Privacidad de EduPlay
 
-**Última actualización:** 21 de abril de 2026
+**Última actualización:** 08 de junio de 2026
 
 En **EduPlay**, valoramos tu privacidad y la seguridad de tus datos. Esta Política de Privacidad describe cómo recopilamos, usamos y protegemos tu información cuando utilizas nuestra aplicación móvil.
 
@@ -8,7 +8,7 @@ En **EduPlay**, valoramos tu privacidad y la seguridad de tus datos. Esta Polít
 
 ### a. Información Proporcionada por el Usuario
 - **Inicio de Sesión con Google:** Si decides utilizar la función de respaldo en la nube, recopilamos tu nombre, dirección de correo electrónico y foto de perfil proporcionados por Google para identificar tu cuenta y sincronizar tus sesiones de juego.
-- **Configuración de IA:** Si introduces tu propia clave de API de Google Gemini, esta se almacena localmente en tu dispositivo y se utiliza únicamente para realizar las peticiones de generación de contenido.
+- **Configuración de IA:** Si introduces tu propia clave de API de Google Gemini, esta se almacena localmente en tu dispositivo y encriptada en **Firebase (Google Cloud)**, se utiliza únicamente para realizar las peticiones de generación de contenido.
 
 ### b. Datos Generados por la Aplicación
 - Almacenamos localmente en tu dispositivo las sesiones de juego generadas (mapas mentales, cuestionarios, etc.).
@@ -19,6 +19,7 @@ Utilizamos la información recopilada exclusivamente para:
 - Permitir el funcionamiento de la aplicación.
 - Sincronizar y respaldar tus datos en la nube.
 - Generar juegos educativos mediante la API de inteligencia artificial.
+- Llevar el control de las sesiones de cortesia, todo dato que llega y se recopila es encriptado.
 
 ## 3. Servicios de Terceros
 EduPlay utiliza los siguientes servicios de terceros que pueden recopilar información según sus propias políticas:
@@ -32,7 +33,7 @@ EduPlay utiliza los siguientes servicios de terceros que pueden recopilar inform
 
 ## 5. Control del Usuario
 - Puedes utilizar la aplicación de forma totalmente local sin iniciar sesión.
-- Puedes cerrar tu sesión en cualquier momento desde la sección de Biblioteca.
+- Puedes cerrar tu sesión en cualquier momento desde la sección de Configuracion o el menu lateral.
 - Puedes solicitar la eliminación de tus datos sincronizados contactando con el soporte técnico.
 
 ## 6. Seguridad
